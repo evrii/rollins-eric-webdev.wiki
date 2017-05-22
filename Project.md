@@ -59,20 +59,20 @@ A curator makes schedules of courses and lectures to help students learn a topic
 ##### Relationships with Domain Objects
 1. Relationship: A curator can create many schedules.
 1. Relationship: A curator can add/remove courses from schedules.
-1. Relationship: A curator can add/remove lectures from schedules.
+1. Relationship: A curator can mark a course as a prerequisite of another course.
 
 ### Teacher
 A teacher creates and submits content.
 #### Goals
-1. Goal: A teacher should be able to add con
-1. Goal:
-1. Goal:
+1. Goal: A teacher should be able to add searchable content.
+1. Goal: A teacher should be able to request a schedule.
+1. Goal: A teacher should be able to comment on all schedules that he contributes.
 
 #### Relationships
 ##### Relationships with Users
-1. Relationship: 
-1. Relationship: 
+1. Relationship: A teacher should be able request a schedule from a curator.
+1. Relationship: A teacher should be able to congratulate students. 
 
 ##### Relationships with Domain Objects
-1. Relationship:
-1. Relationship:
+1. Relationship: A teacher authors many courses.
+1. Relationship: A teacher is a contributor for many schedules.
