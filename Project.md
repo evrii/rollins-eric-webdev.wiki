@@ -37,38 +37,41 @@ A student is a user who learns a subject through the use of a schedule.
 
 #### Relationships
 ##### Relationships with Users
-1. Relationship: 
-1. Relationship:
+1. Relationship: A student can message a curator.
+1. Relationship: A student can follow another student's progress.
 
 ##### Relationships with Domain Objects
-1. Relationship:
-1. Relationship:
+1. Relationship: A student can mark many courses as completed.
+1. Relationship: A student can leave a comments on a schedule.
 
 ### Curator
+A curator makes schedules of courses and lectures to help students learn a topic.
 #### Goals
-1. Goal:
-1. Goal:
-1. Goal:
+1. Goal: A curator should be able to create a new schedule.
+1. Goal: A curator should be able to modify a schedule.
+1. Goal: A curator should be able to recommend schedules to students.
 
 #### Relationships
 ##### Relationships with Users
-1. Relationship:
-1. Relationship:
+1. Relationship: A curator can recommend schedules to many students.
+1. Relationship: A curator can message teachers.
 
 ##### Relationships with Domain Objects
-1. Relationship:
-1. Relationship:
+1. Relationship: A curator can create many schedules.
+1. Relationship: A curator can add/remove courses from schedules.
+1. Relationship: A curator can add/remove lectures from schedules.
 
 ### Teacher
+A teacher creates and submits content.
 #### Goals
-1. Goal:
+1. Goal: A teacher should be able to add con
 1. Goal:
 1. Goal:
 
 #### Relationships
 ##### Relationships with Users
-1. Relationship:
-1. Relationship:
+1. Relationship: 
+1. Relationship: 
 
 ##### Relationships with Domain Objects
 1. Relationship:
