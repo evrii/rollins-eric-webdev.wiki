@@ -8,24 +8,43 @@ The next step in open education is to organize available courses and resources i
 
 ## Domain Objects
 
-### Domain Object 1
+### Schedule
+A schedule is a plan of learning a particular topic.
 #### Relationships:
-1. Relationship:
-1. Relationship:
+1. Relationship: A schedule consists of many courses.
+1. Relationship: A schedule consists of many lectures.
 
-### Domain Object 2
+### Course
+A course is an online class with all of its supporting documents.
 #### Relationships:
-1. Relationship:
-1. Relationship:
+1. Relationship: A course can be a prerequisite to another course.
+1. Relationship: A course can be part of many schedules.
 
-### Domain Object 3
+### Lecture
+A lecture is a link to a self contained lesson. This could be a video or a document.
 #### Relationships:
-1. Relationship:
-1. Relationship:
+1. Relationship: A lecture can be a prerequisite to a course
+1. Relationship: A lecture can be part of many schedules.
 
 ## User Types
 
-### User 1
+### Student
+A student is a user who learns a subject through the use of a schedule.
+#### Goals
+1. Goal: A student can find schedules relating to a particular topic. 
+1. Goal: A user can bookmark a schedule.
+1. Goal: A user can mark progression through a particular schedule.
+
+#### Relationships
+##### Relationships with Users
+1. Relationship: 
+1. Relationship:
+
+##### Relationships with Domain Objects
+1. Relationship:
+1. Relationship:
+
+### Curator
 #### Goals
 1. Goal:
 1. Goal:
@@ -40,22 +59,7 @@ The next step in open education is to organize available courses and resources i
 1. Relationship:
 1. Relationship:
 
-### User 2
-#### Goals
-1. Goal:
-1. Goal:
-1. Goal:
-
-#### Relationships
-##### Relationships with Users
-1. Relationship:
-1. Relationship:
-
-##### Relationships with Domain Objects
-1. Relationship:
-1. Relationship:
-
-### User 3
+### Teacher
 #### Goals
 1. Goal:
 1. Goal:
