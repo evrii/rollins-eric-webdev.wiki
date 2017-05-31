@@ -8,32 +8,32 @@ The next step in open education is to organize available courses and resources i
 
 ## Domain Objects
 
-### Schedule
-A schedule is a plan of learning a particular topic.
+### Curriculum 
+A curriculum is a plan of learning a particular topic.
 #### Relationships:
-1. Relationship: A schedule consists of many courses.
-1. Relationship: A schedule consists of many lectures.
+1. Relationship: A curriculum consists of many courses.
+1. Relationship: A curriculum consists of many lectures.
 
 ### Course
 A course is an online class with all of its supporting documents.
 #### Relationships:
 1. Relationship: A course can be a prerequisite to another course.
-1. Relationship: A course can be part of many schedules.
+1. Relationship: A course can be part of many curricula.
 
 ### Lecture
 A lecture is a link to a self contained lesson. This could be a video or a document.
 #### Relationships:
 1. Relationship: A lecture can be a prerequisite to a course
-1. Relationship: A lecture can be part of many schedules.
+1. Relationship: A lecture can be part of many curricula.
 
 ## User Types
 
 ### Student
-A student is a user who learns a subject through the use of a schedule.
+A student is a user who learns a subject through the use of a curriculum.
 #### Goals
-1. Goal: A student can find schedules relating to a particular topic. 
-1. Goal: A user can bookmark a schedule.
-1. Goal: A user can mark progression through a particular schedule.
+1. Goal: A student can find curricula relating to a particular topic. 
+1. Goal: A user can bookmark a curriculum.
+1. Goal: A user can mark progression through a particular curriculum.
 
 #### Relationships
 ##### Relationships with Users
@@ -42,37 +42,37 @@ A student is a user who learns a subject through the use of a schedule.
 
 ##### Relationships with Domain Objects
 1. Relationship: A student can mark many courses as completed.
-1. Relationship: A student can leave a comments on a schedule.
+1. Relationship: A student can leave a comments on a curriculum.
 
 ### Curator
-A curator makes schedules of courses and lectures to help students learn a topic.
+A curator makes curricula of courses and lectures to help students learn a topic.
 #### Goals
-1. Goal: A curator should be able to create a new schedule.
-1. Goal: A curator should be able to modify a schedule.
-1. Goal: A curator should be able to recommend schedules to students.
+1. Goal: A curator should be able to create a new curriculum.
+1. Goal: A curator should be able to modify a curriculum.
+1. Goal: A curator should be able to recommend curricula to students.
 
 #### Relationships
 ##### Relationships with Users
-1. Relationship: A curator can recommend schedules to many students.
+1. Relationship: A curator can recommend curricula to many students.
 1. Relationship: A curator can message teachers.
 
 ##### Relationships with Domain Objects
-1. Relationship: A curator can create many schedules.
-1. Relationship: A curator can add/remove courses from schedules.
+1. Relationship: A curator can create many curricula.
+1. Relationship: A curator can add/remove courses from curricula.
 1. Relationship: A curator can mark a course as a prerequisite of another course.
 
 ### Teacher
 A teacher creates and submits content.
 #### Goals
 1. Goal: A teacher should be able to add searchable content.
-1. Goal: A teacher should be able to request a schedule.
-1. Goal: A teacher should be able to comment on all schedules that he contributes.
+1. Goal: A teacher should be able to request a curriculum.
+1. Goal: A teacher should be able to comment on all curricula that he contributes.
 
 #### Relationships
 ##### Relationships with Users
-1. Relationship: A teacher should be able request a schedule from a curator.
+1. Relationship: A teacher should be able request a curriculum from a curator.
 1. Relationship: A teacher should be able to congratulate students. 
 
 ##### Relationships with Domain Objects
 1. Relationship: A teacher authors many courses.
-1. Relationship: A teacher is a contributor for many schedules.
+1. Relationship: A teacher is a contributor for many curricula.
